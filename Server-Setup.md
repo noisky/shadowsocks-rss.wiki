@@ -19,8 +19,8 @@ ubuntu/debian：
 
 获取源代码
 -----
-<s>`git clone -b manyuser https://github.com/shadowsocksr/shadowsocksr.git`</s></br>
-`git clone -b manyuser https://github.com/noisky/shadowsocks-rss.git`
+<s>`git clone -b manyuser https://github.com/shadowsocksr/shadowsocksr.git`</s>
+<br />`git clone -b manyuser https://github.com/noisky/shadowsocks-rss.git`
 
 执行完毕后此目录会新建一个shadowsocksr目录，其中根目录的是多用户版（即数据库版，个人用户请忽略这个），子目录中的是单用户版(即shadowsocksr/shadowsocks)。
 
@@ -96,7 +96,7 @@ tail -f /var/log/shadowsocksr.log
 成功后重启ssr服务
 
 ### 自启动 ###
-[System startup script](https://github.com/breakwa11/shadowsocks-rss/wiki/System-startup-script)  
+[System startup script](https://github.com/noisky/shadowsocks-rss/wiki/System-startup-script)  
 
 客户端
 ------
